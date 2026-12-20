@@ -11,23 +11,26 @@
             <div class="Main_box">
                 <h1 class="text-change-color">Giới thiệu</h1>
             </div>   
-            <div class="Left_box">
-                <button onclick="window.location.href='index.html';"
-                class="testbtn"><i class="fa fa-home"></i> Trang chủ</button>
+        <div class="dropdown">
+            <button onclick="myFunction()" class="dropbtn">Menu</button>
+            <div id="myDropdown" class="dropdown-content">
+                <div class="Left_box">
+                    <button onclick="window.location.href='index.html';"
+                    class="testbtn"><i class="fa fa-home"></i> Trang chủ</button>
 
-                <button onclick="window.location.href='Gioi_thieu.html';"
-                class="testbtn"><i class="fa fa-bars"></i> Giới thiệu</button>
+                    <button onclick="window.location.href='Gioi_thieu.html';"
+                    class="testbtn"><i class="fa fa-bars"></i> Giới thiệu</button>
 
-                <button onclick="window.location.href='lien_he.html';"
-                class="testbtn"><i class="fa fa-phone"></i> Liên hệ</button>
-            </div>  
-
+                    <button onclick="window.location.href='lien_he.html';"
+                    class="testbtn"><i class="fa fa-phone"></i> Liên hệ</button>
+                </div>
+        </div>
             <div class="Right_box">
             
                 <div class="witter">
                     <h2>Video⭣</h2>    
                     <a href="https://www.youtube.com/watch?v=gmRVHySuBkE">
-                        <input type="image" src="img/combat_initiation.jpeg" width="350" height="200" >
+                        <input type="image" src="combat_initiation.jpeg" width="350" height="200" >
                     </a>
                 
                     <h3>Combat Initiation</h3>
@@ -43,7 +46,7 @@
                 <div class="witter">
                     <h2>Video⭣</h2>
                     <a href="https://www.youtube.com/watch?v=a-3Wg93EQ5Q">
-                        <input type="image" src="img/tds.webp" width="350" height="200" >
+                        <input type="image" src="tds.webp" width="350" height="200" >
                     </a>
                         <h3>Tower Defense Simulator</h3>
 
@@ -58,7 +61,7 @@
                 <div class="witter">
                     <h2>Video⭣</h2>
                     <a href="https://www.youtube.com/watch?v=kXBP1QeLw3wx">
-                        <input type="image" src="img/Blocktales.png" width="350" height="200" >
+                        <input type="image" src="Blocktales.png" width="350" height="200" >
                     </a>
 
                         <h3>Block Tales</h3>
@@ -72,5 +75,25 @@
                         </p>   
                 </div>
             </div>
+            <script>
+                        function myFunction() {
+                document.getElementById("myDropdown").classList.toggle("show");
+                }
+
+                // Close the dropdown if the user clicks outside of it
+                window.onclick = function(event) {
+                if (!event.target.matches('.dropbtn')) {
+                    var dropdowns = document.getElementsByClassName("dropdown-content");
+                    var i;
+                    for (i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                    }
+                }
+                }
+        </script>
+      
         </body>
 </html>
